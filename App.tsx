@@ -631,6 +631,7 @@ const Game: React.FC = () => {
       />
 
       {/* Footer */}
+    </div>
   );
 };
 
